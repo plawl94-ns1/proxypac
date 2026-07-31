@@ -7,7 +7,7 @@ function FindProxyForURL(url, host) {
         shExpMatch(host, "45.78.209.86") 
     ) {
         // Send traffic matching any condition above through your single proxy
-        return "PROXY 127.0.0.1:1337";
+        return "SOCKS5 127.0.0.1:1337; SOCKS 127.0.0.1:1337; DIRECT";
     }
 
     // 2. All other traffic bypasses the proxy and connects directly
