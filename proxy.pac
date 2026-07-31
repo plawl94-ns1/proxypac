@@ -1,6 +1,4 @@
 function FindProxyForURL(url, host) {
-    // Resolve the domain to an IP address (needed for IP/subnet matching)
-    var resolvedIP = dnsResolve(host);
 
     // 1. Define all web addresses and IP ranges that SHOULD use your proxy
     if (
